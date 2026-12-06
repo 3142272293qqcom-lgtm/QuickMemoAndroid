@@ -1,5 +1,12 @@
 # 随手备忘 QuickMemo 1.0
 
+## 效果展示
+
+<p align="center">
+  <img src="app/fig2.jpg" width="300" alt="随手备忘效果图 1" />
+  <img src="app/fig1.jpg" width="300" alt="随手备忘效果图 2" />
+</p>
+
 原生 Android Java 桌面备忘录。不需要账号、网络权限、广告 SDK 或第三方运行库。最低 Android 6.0 (API 23)。
 
 ## 功能
